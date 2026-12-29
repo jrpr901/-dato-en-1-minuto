@@ -20,3 +20,8 @@ p, li { color: var(--texto); }
 footer { text-align: center; color: var(--gris); font-size: .85rem; padding: 26px; border-top: 1px solid #1e3354; }
 footer a { color: var(--gris); }
 @media (max-width: 600px) { header { flex-wrap: wrap; } nav { margin-left: 0; width: 100%; } h1 { font-size: 1.7rem; } }
+.miri { margin: 48px 0 0; padding: 26px; background: var(--tarjeta); border-radius: 18px; }
+.miri h2 { margin-top: 18px; }
+.miri img { width: 100%; border-radius: 12px; display: block; }
+.miri .redes { margin-bottom: 0; }
+.miri .redes a { background: var(--fondo); }
